@@ -30,7 +30,7 @@ gsap.utils.toArray("[data-reveal]").forEach((element) => {
 
             scrollTrigger: {
                 trigger: element,
-                start: isImage ? "top 85%" : "top 65%",
+                start: isImage ? "top 85%" : "top bottom",
                 toggleActions: "play none none none"
             }
         }
