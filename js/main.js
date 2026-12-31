@@ -29,3 +29,39 @@ gsap.utils.toArray("[data-reveal]").forEach((element) => {
         }
     );
 });
+
+
+// =================================
+// HORIZONTAL CARDS
+// =================================
+
+const cardsSection = document.querySelector(".loved-section");
+const cardsTrack = document.querySelector(".loved-cards");
+
+
+// Calculate Horizontal Distance
+const scrollDistance = () => {
+    return cardsTrack.scrollWidth - window.innerWidth + 100;
+};
+
+
+// Hide cards initially
+gsap.set(cardsTrack, {
+    x: window.innerWidth
+});
+
+
+// Cards Animation
+gsap.to(cardsTrack, {
+    x: () => -scrollDistance(),
+    ease: "none",
+
+    scrollTrigger: {
+        trigger: cardsTrack,
+        start: "top 10%",
+        end: () => `+=${scrollDistance() + window.innerWidth}`,
+        scrub: 1,
+        pin: true,
+        invalidateOnRefresh: true
+    }
+});

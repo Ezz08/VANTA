@@ -473,3 +473,119 @@ a {
     background: white;
     color: #171717;
 }
+
+/* LOVED FOR A REASON */
+
+.loved-section {
+    width: 100%;
+    min-height: 100vh;
+    background: #080808;
+    color: white;
+    padding: 100px 5%;
+    overflow: hidden;
+    position: relative;
+}
+
+/* SECTION HEADER */
+
+.loved-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 18px;
+}
+
+.loved-header .hero-label {
+    color: white;
+    border-color: #777;
+}
+
+.loved-header h2 {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(40px, 6vw, 80px);
+    font-weight: 700;
+    letter-spacing: -4px;
+}
+
+.loved-header p {
+    font-family: 'Raleway', sans-serif;
+    font-size: 16px;
+    color: #999;
+}
+
+/* PRODUCT CARDS */
+
+.loved-cards {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    width: max-content;
+    margin-top: 80px;
+    transform: translateX(100vw);
+}
+
+.product-card {
+    position: relative;
+    width: 470px;
+    height: 590px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 25px;
+    color: white;
+}
+
+/* PRODUCT IMAGE */
+
+.product-card img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+/* IMAGE OVERLAY */
+
+.product-card::after {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top,
+            rgba(0, 0, 0, 0.3),
+            rgba(0, 0, 0, 0.05) 75%);
+}
+
+/* PRODUCT INFO */
+
+.product-info {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.product-info h3 {
+    font-family: 'Inter', sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.product-info span {
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    color: #ddd;
+}
