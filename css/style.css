@@ -1,5 +1,3 @@
-/* RESET */
-
 * {
     margin: 0;
     padding: 0;
@@ -28,8 +26,6 @@ a {
     visibility: hidden;
 }
 
-/* HEADER */
-
 .header {
     width: 100%;
     height: 100px;
@@ -41,14 +37,10 @@ a {
     z-index: 10;
 }
 
-/* LOGO */
-
 .logo {
     width: 175px;
     height: 75px;
 }
-
-/* NAVBAR */
 
 .navbar {
     display: flex;
@@ -57,7 +49,6 @@ a {
     position: relative;
     left: -3rem;
     padding: 15px 35px;
-
 }
 
 .navbar a {
@@ -72,8 +63,6 @@ a {
     color: var(--black);
     text-decoration: underline;
 }
-
-/* HEADER ICONS */
 
 .header-actions {
     display: flex;
@@ -91,6 +80,7 @@ a {
 .icon-link svg {
     width: 100%;
     height: 100%;
+    transition: fill 0.3s ease, stroke 0.3s ease;
 }
 
 .icon-link:hover {
@@ -100,44 +90,32 @@ a {
 .love:hover svg {
     fill: rgb(215, 11, 11);
     stroke: red;
-    transition: .3s ease;
 }
 
 .cart:hover svg {
     fill: rgb(0, 0, 0);
     stroke: rgb(0, 0, 0);
-    transition: .3s ease;
 }
-
-/* HERO */
 
 .hero {
     width: 100%;
     overflow: hidden;
 }
 
-/* HERO INTRO */
-
 .hero-intro {
     padding: 55px 2.7% 40px;
 }
 
-/* LABEL */
-
 .hero-label {
     display: inline-block;
     padding: 5px 12px;
-
     border: 1px solid #888;
     border-radius: 30px;
-
     font-family: 'Raleway', sans-serif;
     font-size: 9px;
     font-weight: 600;
     letter-spacing: 1.5px;
 }
-
-/* HEADING */
 
 .hero-intro h1 {
     font-family: 'Inter', sans-serif;
@@ -145,44 +123,32 @@ a {
     font-weight: 700;
     line-height: 0.95;
     letter-spacing: -7px;
-
     color: #171717;
     margin-top: 25px;
 }
-
-/* HERO FOOTER */
 
 .hero-footer {
     display: flex;
     align-items: center;
     gap: 25px;
-
     margin-top: 35px;
 }
-
-/* DESCRIPTION */
 
 .hero-description {
     width: 350px;
     flex-shrink: 0;
-
     font-family: 'Raleway', sans-serif;
     font-size: 1.2rem;
     font-weight: 500;
     line-height: 1.7;
-
     color: #777;
 }
-
-/* DIVIDER */
 
 .hero-divider {
     height: 1px;
     flex: 1;
     background: #e2e0db;
 }
-
-/* BUTTONS */
 
 .hero-buttons {
     display: flex;
@@ -194,16 +160,16 @@ a {
     display: inline-flex;
     align-items: center;
     gap: 15px;
-
     padding: 12px 22px;
     border-radius: 30px;
-
     font-family: 'Raleway', sans-serif;
     font-size: 11px;
     font-weight: 700;
-
     white-space: nowrap;
-    transition: 0.3s ease;
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease;
 }
 
 .btn-primary {
@@ -225,21 +191,17 @@ a {
     color: white;
 }
 
-/* HERO IMAGE */
-
 .hero-image {
     width: 100%;
     height: 130vh;
     min-height: 350px;
     position: relative;
-    will-change: opacity;
 }
 
 .hero-image img {
     width: 100%;
     height: 100%;
     display: block;
-
     object-fit: cover;
     object-position: center 35%;
 }
@@ -283,8 +245,6 @@ a {
     font-size: 0.7rem;
 }
 
-/* MARQUEE */
-
 .marquee {
     width: 100%;
     background: #171717;
@@ -323,7 +283,6 @@ a {
         transform: translateX(-50%);
     }
 }
-
 
 .brand-intro {
     background: #080808;
@@ -379,7 +338,7 @@ a {
     font-size: 11px;
     font-weight: 600;
     border-radius: 3px;
-    transition: .3s;
+    transition: background-color 0.3s ease;
 }
 
 .about-btn:hover {
@@ -411,8 +370,6 @@ a {
     letter-spacing: .5px;
 }
 
-/* MEN OR WOMEN */
-
 .menOrWomen {
     padding: 100px 5%;
     display: flex;
@@ -421,18 +378,16 @@ a {
     gap: 45px;
 }
 
-.style{
+.style {
     font-size: 10px;
 }
 
-.titleSideSec{
+.titleSideSec {
     font-family: 'Raleway', sans-serif;
     line-height: 1.05;
     font-size: 3rem;
     font-weight: 500;
 }
-
-/* CARDS */
 
 .cards-img {
     width: 100%;
@@ -440,8 +395,6 @@ a {
     grid-template-columns: repeat(2, 1fr);
     gap: 25px;
 }
-
-/* CARD */
 
 .women,
 .Men {
@@ -456,8 +409,6 @@ a {
     padding: 45px;
     color: white;
 }
-
-/* IMAGE */
 
 .women img,
 .Men img {
@@ -474,21 +425,15 @@ a {
     transform: scale(1.05);
 }
 
-/* DARK OVERLAY */
-
 .women::after,
 .Men::after {
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(
-        to top,
-        rgba(0, 0, 0, 0.75),
-        rgba(0, 0, 0, 0.05) 75%
-    );
+    background: linear-gradient(to top,
+            rgba(0, 0, 0, 0.75),
+            rgba(0, 0, 0, 0.05) 75%);
 }
-
-/* CONTENT */
 
 .women h2,
 .Men h2,
