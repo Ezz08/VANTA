@@ -65,3 +65,45 @@ gsap.to(cardsTrack, {
         invalidateOnRefresh: true
     }
 });
+
+
+// Select Cards
+const valueCards = gsap.utils.toArray(".value-card");
+
+
+// Create Timeline
+const valuesTl = gsap.timeline({
+
+    scrollTrigger: {
+
+        trigger: ".values-cards",
+
+        start: "top top+=100",
+
+        end: "+=300%",
+
+        pin: true,
+
+        scrub: 2
+
+    }
+
+});
+
+
+// Animate Cards
+valuesTl.fromTo(
+
+    valueCards.slice(1),
+
+    {
+        y: 1290
+    },
+
+    {
+        y: 0,
+        ease: "power2.out",
+        stagger: 0.5
+    }
+
+);

@@ -589,3 +589,191 @@ a {
     font-size: 14px;
     color: #ddd;
 }
+
+/* =========================
+   VALUES SECTION
+========================= */
+
+.values-section {
+    background: black;
+    color: #fff;
+    padding: 130px 7%;
+    overflow: hidden;
+}
+
+.values-container {
+    max-width: 1400px;
+    margin: auto;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.values-header {
+    margin-bottom: 75px;
+}
+
+.section-label {
+    display: inline-block;
+    color: #878787;
+    font-family: 'Raleway', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.values-header h2 {
+    font-family: 'Raleway', sans-serif;
+    font-size: clamp(45px, 7vw, 95px);
+    font-weight: 700;
+    line-height: 0.95;
+    letter-spacing: -4px;
+    margin-bottom: 30px;
+}
+
+.values-header p {
+    max-width: 540px;
+    color: #878787;
+    font-family: 'Raleway', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.9;
+}
+
+
+/* =========================
+   CARDS CONTAINER
+========================= */
+
+.values-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+
+/* =========================
+   INDIVIDUAL CARD
+========================= */
+
+.value-card {
+    position: relative;
+
+    min-height: 390px;
+    padding: 40px 50px;
+
+    border-radius: 5px;
+    flex-shrink: 0;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    overflow: hidden;
+}
+
+.value-card:not(:first-child) {
+    margin-top: -420px;
+}
+
+/* =========================
+   CARD NUMBER
+========================= */
+
+.card-number {
+    font-size: 2.5rem;
+    font-family: 'Bodoni Moda', serif;
+    font-weight: 600;
+    letter-spacing: 2px;
+    opacity: 0.7;
+}
+
+
+/* =========================
+   CARD CONTENT
+========================= */
+
+.card-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.card-content h3 {
+    font-family: 'Raleway', sans-serif;
+    font-size: clamp(25px, 3vw, 38px);
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: 18px;
+}
+
+.card-content p {
+    max-width: 620px;
+
+    font-size: 17px;
+    font-family: 'Raleway', sans-serif;
+
+    line-height: 1.9;
+    font-weight: 500;
+
+    opacity: 0.75;
+}
+
+
+/* =========================
+   LARGE TYPOGRAPHY
+========================= */
+
+.card-visual {
+    position: absolute;
+
+    right: 35px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    font-family: 'Raleway', sans-serif;
+    font-size: clamp(55px, 9vw, 130px);
+    font-weight: 800;
+    letter-spacing: -7px;
+
+    opacity: 0.13;
+
+    white-space: nowrap;
+
+    user-select: none;
+    pointer-events: none;
+}
+
+
+/* =========================
+   CARD COLORS
+========================= */
+
+.card-one {
+    background: #ffffff;
+    color: #202020;
+    z-index: 1;
+}
+
+.card-two {
+    background: #d81159;
+    color: #211719;
+    z-index: 2;
+}
+
+.card-three {
+    background: #fff700;
+    color: #282317;
+    z-index: 3;
+}
+
+.card-four {
+    background: #e03400;
+    color: #251912;
+    z-index: 4;
+}
